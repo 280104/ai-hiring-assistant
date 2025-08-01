@@ -1,0 +1,10 @@
+{
+  "full_name": "charan",
+  "email": "charankolli573@gmail.com",
+  "phone": "9490651712",
+  "location": "mangalagiri",
+  "experience": "0",
+  "position": "ai/ml intern",
+  "tech_stack": "python, java, ML",
+  "technical_questions": " 1. **Python - Easy:**\n   \"Can you explain how you would implement a simple web scraper using Python and BeautifulSoup to extract some specific data from a given website?\"\n\n2. **Java - Medium:**\n   \"Write a Java code snippet that efficiently sorts an ArrayList of custom objects, where the objects have an id, name, and score property, and you only want to sort by id and score, but in case of a tie, sort by name.\"\n\n3. **Machine Learning - Easy:**\n   \"Describe a simple machine learning algorithm, its working principle, and an example of a real-world application.\"\n\n4. **Python - Medium:**\n   \"You are given a CSV file containing real-world data. Write a Python script that reads this data, cleans it (e.g., handling missing values, data normalization), and prepares it for training a machine learning model.\"\n\n5. **Java - Hard:**\n   \"Suppose you have a large data set represented as a Java Map<Long, Employee>. Design an efficient algorithm or use built-in libraries in Java to find the top three employees with the highest salary, where salary is the value in the Map, and the Employee is the key. Assume that each Employee object has methods like getName(), getSalary(), and getDepartment().\"\n\n6. **Machine Learning - Hard:**\n   \"You are given a large dataset containing customer transactional data, with attributes like customer ID, transaction amount, date, and product category. Design a machine learning model to predict customer churn using this data.\"\n\n   [Note: Highlight the specific ML techniques (e.g., clustering, regression, random forest, SVM) and evaluation metrics (e.g., accuracy, precision, recall, F1 score) that the candidate should consider when addressing this problem.]"
+}
