@@ -75,13 +75,6 @@ An intelligent AI-powered hiring assistant chatbot built with Streamlit, designe
 
 ---
 
-## 📷 Demo
-
-> 💡 Optional: Include a Loom video or screenshot walkthrough here.  
-> You can also run the app locally using the steps above.
-
----
-
 ## 🎯 Prompt Design
 
 Prompts are structured to:
